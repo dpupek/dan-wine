@@ -12,20 +12,39 @@ class DataTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name)
-        for item in ("config.json", "preferences", "tastings", "research", "schemas"):
-            src = ROOT / item
-            dest = self.root / item
-            if src.is_dir():
-                shutil.copytree(src, dest)
-            else:
-                shutil.copyfile(src, dest)
+        # Synthetic fixtures deliberately do not depend on the growing journal.
+        shutil.copytree(ROOT / "schemas", self.root / "schemas")
+        shutil.copyfile(ROOT / "config.json", self.root / "config.json")
+        profile = {
+            "schema_version": 1, "profile_id": "dan", "updated_on": "2026-12-18",
+            "preferred": ["Synthetic preference"], "avoid": [], "style_hypotheses": [],
+            "weights": {"finish_tartness":40, "body_structure":25, "fruit_spice":20,
+                        "oak_balance":10, "style":5},
+            "weight_status": "initial_heuristic"}
+        pref = self.root / "preferences/dan.json"
+        pref.parent.mkdir(parents=True)
+        pref.write_text(json.dumps(profile), encoding="utf-8")
         self.path = self.root / "tastings/2026/12.json"
-        self.data = read(self.path)
-        self.record = self.data["records"][0]
+        self.path.parent.mkdir(parents=True)
+        self.record = {
+            "schema_version": 1, "id": "87654321-4321-4321-8123-123456789abc",
+            "recorded_on": "2026-12-18", "reported_on": None, "tasted_on": None,
+            "wine": {"producer": "Synthetic Winery", "label": "Fixture Red",
+                     "vintage": None, "varieties": [], "region": None, "identity_notes": None},
+            "outcome": "liked", "notes": "Synthetic test observation.",
+            "sensory": {**{key: None for key in ("body", "structure", "finish",
+                "perceived_tartness", "oak", "fruit", "spice", "astringency",
+                "alcohol_heat", "sweetness")}, "descriptors": []},
+            "would_purchase_again": None, "flight_id": None,
+            "source": {"kind": "user_report", "reference": "Synthetic fixture",
+                       "text_kind": "verbatim", "identity_basis": "user_report"}}
+        self.data = {"schema_version": 1, "recorded_month": "2026-12",
+                     "records": [self.record]}
+        self.save()
     def save(self):
         self.path.write_text(json.dumps(self.data), encoding="utf-8")
-    def test_valid_seed(self):
-        self.assertGreaterEqual(validate(self.root)["tasting"], 10)
+    def test_valid_fixture(self):
+        self.assertEqual(validate(self.root)["tasting"], 1)
     def test_duplicate_id(self):
         self.data["records"].append(copy.deepcopy(self.record))
         self.save()
@@ -45,6 +64,15 @@ class DataTests(unittest.TestCase):
         self.record["recorded_on"] = "2026-12-99"
         self.save()
         with self.assertRaises(ValidationError):
+            validate(self.root)
+    def test_report_date_before_ingest_is_valid(self):
+        self.record["reported_on"] = "2025-11-02"
+        self.save()
+        self.assertEqual(validate(self.root)["tasting"], 1)
+    def test_future_report_date_is_invalid(self):
+        self.record["reported_on"] = "2026-12-19"
+        self.save()
+        with self.assertRaisesRegex(ValueError, "reported_on after recording"):
             validate(self.root)
     def test_bad_weight_total(self):
         p = self.root / "preferences/dan.json"
