@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "profile_id": "dan",
+  "updated_on": "2026-12-18",
+  "preferred": [
+    "Smooth, rounded, velvety finish without sour aftertaste",
+    "Ripe fruit-forward reds; cherry, plum or mocha notes",
+    "Balanced oak and vanilla; enjoyable spice",
+    "Substantial body and satisfying structure; a slight acidic edge can be acceptable with good body"
+  ],
+  "avoid": [
+    "Pronounced tart or sour finish",
+    "Overly earthy, bitter or sharp wines",
+    "Thin body combined with acidic finish"
+  ],
+  "style_hypotheses": [
+    "California coastal Pinot Noir in a soft ripe style",
+    "Soft Merlot",
+    "Argentinian Malbec with plum and chocolate",
+    "Some softer Oregon Pinot Noir; evaluate individual bottles",
+    "Burgundian-style Pinot Noir is generally a lower-confidence match, not an absolute exclusion"
+  ],
+  "weights": {
+    "finish_tartness": 40,
+    "body_structure": 25,
+    "fruit_spice": 20,
+    "oak_balance": 10,
+    "style": 5
+  },
+  "weight_status": "initial_heuristic"
+}

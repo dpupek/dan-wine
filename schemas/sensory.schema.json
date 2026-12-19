@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dpupek/dan-wine/schemas/sensory.schema.json",
+  "title": "sensory",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "body": {
+      "anyOf": [
+        {
+          "enum": [
+            "light",
+            "medium",
+            "full",
+            "thin"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "structure": {
+      "anyOf": [
+        {
+          "enum": [
+            "weak",
+            "good",
+            "strong"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "finish": {
+      "anyOf": [
+        {
+          "enum": [
+            "smooth",
+            "sharp",
+            "mixed"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "perceived_tartness": {
+      "anyOf": [
+        {
+          "enum": [
+            "low",
+            "moderate",
+            "high"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "oak": {
+      "anyOf": [
+        {
+          "enum": [
+            "absent",
+            "subtle",
+            "present",
+            "pronounced",
+            "excessive"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "fruit": {
+      "anyOf": [
+        {
+          "enum": [
+            "subtle",
+            "present",
+            "fruit_forward"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "spice": {
+      "anyOf": [
+        {
+          "enum": [
+            "subtle",
+            "present",
+            "pronounced"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "astringency": {
+      "anyOf": [
+        {
+          "enum": [
+            "low",
+            "moderate",
+            "high"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "alcohol_heat": {
+      "anyOf": [
+        {
+          "enum": [
+            "low",
+            "moderate",
+            "high"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "sweetness": {
+      "anyOf": [
+        {
+          "enum": [
+            "dry",
+            "slightly_sweet",
+            "sweet"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "descriptors": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 80
+      },
+      "maxItems": 30,
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "body",
+    "structure",
+    "finish",
+    "perceived_tartness",
+    "oak",
+    "fruit",
+    "spice",
+    "astringency",
+    "alcohol_heat",
+    "sweetness",
+    "descriptors"
+  ]
+}

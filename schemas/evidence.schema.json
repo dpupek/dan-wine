@@ -1,0 +1,343 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dpupek/dan-wine/schemas/evidence.schema.json",
+  "title": "evidence",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "recorded_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "wine": {
+      "$ref": "wine.schema.json"
+    },
+    "applicability": {
+      "enum": [
+        "exact_vintage",
+        "non_vintage_release",
+        "label_general",
+        "vintage_unspecified"
+      ]
+    },
+    "metric": {
+      "enum": [
+        "mlf_status",
+        "mlf_percent",
+        "ph",
+        "titratable_acidity",
+        "residual_sugar",
+        "abv",
+        "oak_aging",
+        "sensory_description",
+        "grape_composition"
+      ]
+    },
+    "value": {},
+    "unit": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "publisher",
+        "retrieved_on",
+        "kind",
+        "summary"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "retrieved_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "kind": {
+          "enum": [
+            "producer_technical_sheet",
+            "producer_statement",
+            "independent_lab",
+            "research",
+            "retailer",
+            "review",
+            "other"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 800
+        }
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "recorded_on",
+    "wine",
+    "applicability",
+    "metric",
+    "value",
+    "unit",
+    "source"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "mlf_status"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "enum": [
+              "full",
+              "partial",
+              "none",
+              "unknown"
+            ]
+          },
+          "unit": {
+            "const": null
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "mlf_percent"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "unit": {
+            "const": "%"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "ph"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 14
+          },
+          "unit": {
+            "const": null
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "titratable_acidity"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "number",
+            "minimum": 0
+          },
+          "unit": {
+            "const": "g/L as tartaric acid"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "residual_sugar"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "number",
+            "minimum": 0
+          },
+          "unit": {
+            "const": "g/L"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "abv"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "unit": {
+            "const": "% ABV"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "oak_aging"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          },
+          "unit": {
+            "const": null
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "sensory_description"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          },
+          "unit": {
+            "const": null
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "metric": {
+            "const": "grape_composition"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 600
+          },
+          "unit": {
+            "const": null
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "applicability": {
+            "const": "exact_vintage"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "wine": {
+            "properties": {
+              "vintage": {
+                "type": "integer"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "applicability": {
+            "const": "non_vintage_release"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "wine": {
+            "properties": {
+              "vintage": {
+                "const": "NV"
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

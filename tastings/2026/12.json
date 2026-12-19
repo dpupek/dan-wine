@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "recorded_month": "2026-12",
+  "records": [
+    {
+      "schema_version": 1,
+      "id": "d60b196a-dd17-5079-aa84-675f19ab251e",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2025-11-02",
+      "tasted_on": null,
+      "wine": {
+        "producer": "Meiomi",
+        "label": "Pinot Noir",
+        "vintage": null,
+        "varieties": [
+          "Pinot Noir"
+        ],
+        "region": null,
+        "identity_notes": null
+      },
+      "outcome": "favorite",
+      "sensory": {
+        "body": null,
+        "structure": null,
+        "finish": "smooth",
+        "perceived_tartness": null,
+        "oak": null,
+        "fruit": "fruit_forward",
+        "spice": null,
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": null,
+        "descriptors": [
+          "soft",
+          "silky",
+          "rich fruit"
+        ]
+      },
+      "notes": "One of my favorites is Meiomi Pinot Noir; soft finish, rich fruit and silky texture.",
+      "would_purchase_again": null,
+      "flight_id": null,
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "project preferences and conversation dated 2025-11-02",
+        "text_kind": "paraphrase",
+        "identity_basis": "user_report"
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "4ec23b6d-3aeb-5008-aec6-2bd83ec222ab",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2025-11-02",
+      "tasted_on": null,
+      "wine": {
+        "producer": "DeLoach",
+        "label": "Pinot Noir",
+        "vintage": null,
+        "varieties": [
+          "Pinot Noir"
+        ],
+        "region": null,
+        "identity_notes": null
+      },
+      "outcome": "disliked",
+      "sensory": {
+        "body": null,
+        "structure": null,
+        "finish": "sharp",
+        "perceived_tartness": null,
+        "oak": null,
+        "fruit": null,
+        "spice": null,
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": null,
+        "descriptors": [
+          "sour finish"
+        ]
+      },
+      "notes": "Sour finish compared with Meiomi. Did not like it.",
+      "would_purchase_again": null,
+      "flight_id": null,
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "project preferences and conversation dated 2025-11-02",
+        "text_kind": "paraphrase",
+        "identity_basis": "user_report"
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "2b27db6c-7a43-54ba-9f47-38afe09b0307",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2025-11-06",
+      "tasted_on": null,
+      "wine": {
+        "producer": "Castoro Cellars",
+        "label": "Merlot",
+        "vintage": null,
+        "varieties": [
+          "Merlot"
+        ],
+        "region": null,
+        "identity_notes": null
+      },
+      "outcome": "liked",
+      "sensory": {
+        "body": null,
+        "structure": null,
+        "finish": null,
+        "perceived_tartness": null,
+        "oak": null,
+        "fruit": null,
+        "spice": null,
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": null,
+        "descriptors": []
+      },
+      "notes": "Merlot, Castoro Cellars is a keeper",
+      "would_purchase_again": null,
+      "flight_id": null,
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "conversation dated 2025-11-06",
+        "text_kind": "verbatim",
+        "identity_basis": "user_report"
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "d0e3ce71-f667-5b33-9158-08ed1493ad56",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2026-01-04",
+      "tasted_on": null,
+      "wine": {
+        "producer": "Flowers",
+        "label": "Sonoma Coast Pinot Noir",
+        "vintage": null,
+        "varieties": [
+          "Pinot Noir"
+        ],
+        "region": "Sonoma Coast, California",
+        "identity_notes": null
+      },
+      "outcome": "liked",
+      "sensory": {
+        "body": null,
+        "structure": null,
+        "finish": null,
+        "perceived_tartness": null,
+        "oak": null,
+        "fruit": "present",
+        "spice": null,
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": null,
+        "descriptors": [
+          "slightly acidic",
+          "fruity"
+        ]
+      },
+      "notes": "I tried the flowers…it was good but slightly acidic….definitely had some fruity notes though",
+      "would_purchase_again": null,
+      "flight_id": null,
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "conversation dated 2026-01-04",
+        "text_kind": "verbatim",
+        "identity_basis": "user_report"
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "ae187ff5-c551-5991-8ce4-b0eb00d4c282",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2026-10-19",
+      "tasted_on": null,
+      "wine": {
+        "producer": "Pasqua",
+        "label": null,
+        "vintage": null,
+        "varieties": [],
+        "region": null,
+        "identity_notes": "Exact label and variety unresolved."
+      },
+      "outcome": "liked",
+      "sensory": {
+        "body": null,
+        "structure": null,
+        "finish": "smooth",
+        "perceived_tartness": null,
+        "oak": null,
+        "fruit": null,
+        "spice": "pronounced",
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": null,
+        "descriptors": []
+      },
+      "notes": "Pasqua is great..remember this in the future. Has smooth finish lots of spice",
+      "would_purchase_again": null,
+      "flight_id": null,
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "conversation dated 2026-10-19",
+        "text_kind": "verbatim",
+        "identity_basis": "user_report"
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "220237b7-8cee-530f-87c1-c8dd3d67c0e7",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2026-10-22",
+      "tasted_on": null,
+      "wine": {
+        "producer": null,
+        "label": null,
+        "vintage": null,
+        "varieties": [
+          "Sangiovese"
+        ],
+        "region": null,
+        "identity_notes": "Producer and label unresolved."
+      },
+      "outcome": "unrated",
+      "sensory": {
+        "body": "thin",
+        "structure": null,
+        "finish": "sharp",
+        "perceived_tartness": null,
+        "oak": null,
+        "fruit": null,
+        "spice": "present",
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": null,
+        "descriptors": [
+          "slightly thin",
+          "finish a little too acidic"
+        ]
+      },
+      "notes": "The Sangiovese had good spice but the structure was slightly thin and the finish was a little too acidic",
+      "would_purchase_again": null,
+      "flight_id": null,
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "conversation dated 2026-10-22",
+        "text_kind": "verbatim",
+        "identity_basis": "user_report"
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "3272839e-e792-5e54-96c4-7e22b1283999",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2026-10-22",
+      "tasted_on": null,
+      "wine": {
+        "producer": null,
+        "label": null,
+        "vintage": null,
+        "varieties": [
+          "Barbera"
+        ],
+        "region": null,
+        "identity_notes": "Producer and label unresolved."
+      },
+      "outcome": "unrated",
+      "sensory": {
+        "body": null,
+        "structure": null,
+        "finish": "sharp",
+        "perceived_tartness": null,
+        "oak": null,
+        "fruit": null,
+        "spice": null,
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": "slightly_sweet",
+        "descriptors": [
+          "acid builds with more sips"
+        ]
+      },
+      "notes": "The barberra is slightly sweet start but has an acidic ending. The acid builds with more sips.",
+      "would_purchase_again": null,
+      "flight_id": null,
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "conversation dated 2026-10-22",
+        "text_kind": "verbatim",
+        "identity_basis": "user_report"
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "9eb6fd30-ae8c-54a4-8f44-60223a93ddc5",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2026-10-30",
+      "tasted_on": null,
+      "wine": {
+        "producer": "Charles & Charles",
+        "label": "Cabernet Sauvignon / Syrah red blend",
+        "vintage": null,
+        "varieties": [
+          "Cabernet Sauvignon",
+          "Syrah"
+        ],
+        "region": "Washington",
+        "identity_notes": "Menu reports 60% Cabernet Sauvignon / 40% Syrah; vintage and composition not independently verified."
+      },
+      "outcome": "liked",
+      "sensory": {
+        "body": "thin",
+        "structure": null,
+        "finish": null,
+        "perceived_tartness": null,
+        "oak": null,
+        "fruit": null,
+        "spice": null,
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": null,
+        "descriptors": [
+          "some acidic ending"
+        ]
+      },
+      "notes": "A little thin; some acidity on the finish. All three wines in the flight were liked.",
+      "would_purchase_again": null,
+      "flight_id": "6e1f1ee1-1203-5fca-895a-7f6db6246c8a",
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "wine-tasting-notes-2026-10-30.md; user comments and supplied flight menu",
+        "text_kind": "paraphrase",
+        "identity_basis": "menu"
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "dfb4752d-a1cc-578b-9b34-ee60089e9ec1",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2026-10-30",
+      "tasted_on": null,
+      "wine": {
+        "producer": "Robert Hall",
+        "label": "Cabernet Sauvignon",
+        "vintage": null,
+        "varieties": [
+          "Cabernet Sauvignon"
+        ],
+        "region": "Paso Robles, California",
+        "identity_notes": null
+      },
+      "outcome": "liked",
+      "sensory": {
+        "body": "full",
+        "structure": "good",
+        "finish": null,
+        "perceived_tartness": null,
+        "oak": null,
+        "fruit": null,
+        "spice": null,
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": null,
+        "descriptors": [
+          "tiny acidic edge"
+        ]
+      },
+      "notes": "Good structure, full-bodied, a tiny acidic edge. All three wines in the flight were liked.",
+      "would_purchase_again": null,
+      "flight_id": "6e1f1ee1-1203-5fca-895a-7f6db6246c8a",
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "wine-tasting-notes-2026-10-30.md; user comments and supplied flight menu",
+        "text_kind": "paraphrase",
+        "identity_basis": "menu"
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "31fe889d-89bb-547b-a47a-cba502462b0e",
+      "recorded_on": "2026-12-18",
+      "reported_on": "2026-10-30",
+      "tasted_on": null,
+      "wine": {
+        "producer": "Old Soul",
+        "label": "Old Vine Zinfandel",
+        "vintage": null,
+        "varieties": [
+          "Zinfandel"
+        ],
+        "region": "Lodi, California",
+        "identity_notes": null
+      },
+      "outcome": "favorite",
+      "sensory": {
+        "body": null,
+        "structure": "good",
+        "finish": "smooth",
+        "perceived_tartness": null,
+        "oak": "pronounced",
+        "fruit": null,
+        "spice": null,
+        "astringency": null,
+        "alcohol_heat": null,
+        "sweetness": null,
+        "descriptors": [
+          "best structure in flight",
+          "smoothest oakiest finish"
+        ]
+      },
+      "notes": "Best structure of the flight; smoothest, oakiest finish. All three wines in the flight were liked.",
+      "would_purchase_again": null,
+      "flight_id": "6e1f1ee1-1203-5fca-895a-7f6db6246c8a",
+      "source": {
+        "kind": "historical_user_report",
+        "reference": "wine-tasting-notes-2026-10-30.md; user comments and supplied flight menu",
+        "text_kind": "paraphrase",
+        "identity_basis": "menu"
+      }
+    }
+  ]
+}

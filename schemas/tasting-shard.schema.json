@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dpupek/dan-wine/schemas/tasting-shard.schema.json",
+  "title": "tasting-shard",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "recorded_month": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "$ref": "tasting.schema.json"
+      },
+      "maxItems": 150
+    }
+  },
+  "required": [
+    "schema_version",
+    "recorded_month",
+    "records"
+  ]
+}

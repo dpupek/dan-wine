@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dpupek/dan-wine/schemas/tasting.schema.json",
+  "title": "tasting",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "recorded_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "reported_on": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "tasted_on": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "wine": {
+      "$ref": "wine.schema.json"
+    },
+    "outcome": {
+      "enum": [
+        "favorite",
+        "liked",
+        "mixed",
+        "disliked",
+        "unrated"
+      ]
+    },
+    "sensory": {
+      "$ref": "sensory.schema.json"
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 3000
+    },
+    "would_purchase_again": {
+      "anyOf": [
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "flight_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "format": "uuid"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "source": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "$id": "https://github.com/dpupek/dan-wine/schemas/observation-source.schema.json",
+      "title": "observation-source",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "user_report",
+            "historical_user_report",
+            "user_confirmed_import"
+          ]
+        },
+        "reference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "text_kind": {
+          "enum": [
+            "verbatim",
+            "paraphrase"
+          ]
+        },
+        "identity_basis": {
+          "enum": [
+            "user_report",
+            "menu",
+            "label",
+            "unresolved"
+          ]
+        }
+      },
+      "required": [
+        "kind",
+        "reference",
+        "text_kind",
+        "identity_basis"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "recorded_on",
+    "reported_on",
+    "tasted_on",
+    "wine",
+    "outcome",
+    "sensory",
+    "notes",
+    "would_purchase_again",
+    "flight_id",
+    "source"
+  ]
+}

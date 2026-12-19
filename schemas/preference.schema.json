@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/dpupek/dan-wine/schemas/preference.schema.json",
+  "title": "preference",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "profile_id": {
+      "const": "dan"
+    },
+    "updated_on": {
+      "type": "string",
+      "format": "date"
+    },
+    "preferred": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      },
+      "maxItems": 30,
+      "uniqueItems": true
+    },
+    "avoid": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      },
+      "maxItems": 30,
+      "uniqueItems": true
+    },
+    "style_hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300
+      },
+      "maxItems": 30,
+      "uniqueItems": true
+    },
+    "weights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "finish_tartness",
+        "body_structure",
+        "fruit_spice",
+        "oak_balance",
+        "style"
+      ],
+      "properties": {
+        "finish_tartness": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "body_structure": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "fruit_spice": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "oak_balance": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "style": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        }
+      }
+    },
+    "weight_status": {
+      "enum": [
+        "initial_heuristic",
+        "user_adjusted"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "profile_id",
+    "updated_on",
+    "preferred",
+    "avoid",
+    "style_hypotheses",
+    "weights",
+    "weight_status"
+  ]
+}

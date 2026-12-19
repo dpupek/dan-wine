@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "first_recorded_month": "2026-12",
+  "max_records_per_shard": 150,
+  "profile_path": "preferences/dan.json"
+}
